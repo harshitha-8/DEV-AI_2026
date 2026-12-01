@@ -39,7 +39,7 @@ This project asks whether that fact alone can supply supervision. Can a model le
 
 In cotton production, chemical defoliation removes the leaf canopy over several days while mature bolls stay approximately stationary. Time does not merely transform the scene here. It reveals it.
 
-<p align="center"><img src="docs/assets/revealing_event.jpg" width="92%" alt="Day 0, day 3 and day 7 of defoliation over the same plot"></p>
+<p align="center"><img src="docs/assets/revealing_event.jpg" width="92%" alt="The same plot before and after defoliation"></p>
 
 The later view contains information the earlier view lacks. We treat it as **privileged information**: it shapes the representation during training and is unavailable when predictions are made.
 
